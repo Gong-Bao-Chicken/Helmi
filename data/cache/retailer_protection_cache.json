@@ -1025,10 +1025,17 @@
     "error": null
   },
   "bontrager-solstice-mips": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/200360426_-solstice-helmet-radioactive-yellow-bontrager.html",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "sweet_2vi",
+    "snippet": "-I 2.0 ab&nbsp;43,95 € 4 Cratoni MadCat MIPS ab&nbsp;71,85 € 5 uvex i-vo 2 MIPS Helmet 2026 ab&nbsp;79,9",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
+    ],
+    "error": null
   },
   "trek-circuit-wavecel": {
     "fetched": true,
@@ -2289,10 +2296,17 @@
     "error": null
   },
   "giro-foray-mips": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/4531601_-foray-giro.html",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "mips_standard",
+    "snippet": "Produkte Rennradhelme 1 uvex Surge Aero Mips ab&nbsp;136,99 € 2 uvex i-vo 2 MIPS Helmet 2026 ab&nbsp;79,",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
+    ],
+    "error": null
   },
   "abus-motrip": {
     "fetched": true,

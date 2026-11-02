@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-10-26T09:33:43.472324+00:00",
+    "generated_at": "2026-11-02T11:49:18.677952+00:00",
     "sources": {
       "certimoov": {
         "fetched": 228,
@@ -12,7 +12,10 @@
       },
       "nsw_helmet_star": {
         "fetched": 139,
-        "matched": 54
+        "matched": 52,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.helmetstar.com.au/adult-helmets'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "stale": true,
+        "stale_since": "2026-10-26T09:33:43.472324+00:00"
       }
     },
     "match_count": 81,

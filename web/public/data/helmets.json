@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T09:01:56.345665+00:00",
+    "generated_at": "2026-11-30T14:45:35.202801+00:00",
     "source_url": "https://www.helmet.beam.vt.edu/js/bicycleData.js",
     "helmet_count_total": 624,
     "helmet_count_european_market": 403,
@@ -30,7 +30,10 @@
     "extra_ratings_sources": {
       "certimoov": {
         "fetched": 228,
-        "matched": 43
+        "matched": 35,
+        "error": "ReadTimeout: The read operation timed out",
+        "stale": true,
+        "stale_since": "2026-11-30T09:01:51.981419+00:00"
       },
       "folksam": {
         "fetched": 20,
@@ -46,9 +49,9 @@
     },
     "extra_ratings_match_count": 81,
     "style_verification": {
-      "cached": 618,
+      "cached": 624,
       "fetched": 0,
-      "skipped": 6,
+      "skipped": 0,
       "matched": 34,
       "mismatch": 0,
       "unknown": 590
@@ -61,40 +64,40 @@
       "errors": 0
     },
     "retailer_protection": {
-      "cached": 329,
+      "cached": 333,
       "fetched": 0,
-      "skipped": 295,
-      "detected": 274,
+      "skipped": 291,
+      "detected": 281,
       "errors": 0
     },
     "mips_detection": {
-      "mips_detected": 329,
-      "from_lookup": 97,
-      "from_text": 232
+      "mips_detected": 333,
+      "from_lookup": 102,
+      "from_text": 231
     },
-    "market_prices_fetched_at": "2026-11-30T10:19:38.044954+00:00",
+    "market_prices_fetched_at": "2026-11-30T14:54:34.224058+00:00",
     "exchange_rates": {
       "base": "USD",
       "EUR": 0.91266,
       "CHF": 0.83572,
       "date": "2026-11-27",
-      "source": "frankfurter"
+      "source": "cached"
     },
     "market_prices_stats": {
       "checked": 403,
-      "priced": 326,
+      "priced": 219,
       "better": 206,
-      "cached": 0,
-      "skipped": 77
+      "cached": 320,
+      "skipped": 72
     },
     "market_price_note": "Each country only takes prices from its own shops: Geizhals and Idealo (DE, AT), toppreise.ch (CH); Amazon when comparison sites have none. Median daily price over 14 days (30 when there are too few); implausible offers are dropped (market_prices_outliers).",
     "market_prices_source_errors": {
       "geizhals": {
-        "count": 381,
+        "count": 81,
         "last_error": "blocked or rate-limited (429/403 bot challenge)"
       },
       "geizhals_at": {
-        "count": 381,
+        "count": 81,
         "last_error": "blocked or rate-limited (429/403 bot challenge)"
       }
     },
@@ -258,6 +261,20 @@
             "reason": "0.22x test price"
           }
         ],
+        "met-manta": [
+          {
+            "source": "idealo",
+            "title": "MET Manta Helm",
+            "price": 63.89,
+            "currency": "EUR",
+            "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/5040596_-manta-helm-met.html",
+            "rating": null,
+            "review_count": null,
+            "available": true,
+            "match_score": 1.0,
+            "reason": "0.19x test price"
+          }
+        ],
         "endura-hummvee-mips": [
           {
             "source": "geizhals",
@@ -303,20 +320,6 @@
             "price": 31.18,
             "currency": "EUR",
             "url": "https://www.amazon.de/dp/B0H7GY76WV",
-            "rating": null,
-            "review_count": null,
-            "available": true,
-            "match_score": 1.0,
-            "reason": "0.19x test price"
-          }
-        ],
-        "met-manta": [
-          {
-            "source": "idealo",
-            "title": "MET Manta Helm",
-            "price": 63.89,
-            "currency": "EUR",
-            "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/5040596_-manta-helm-met.html",
             "rating": null,
             "review_count": null,
             "available": true,
@@ -1813,7 +1816,7 @@
         "label": "MIPS Air Node",
         "group": "rotational",
         "hint": "MIPS variant: MIPS Air Node",
-        "count": 15,
+        "count": 17,
         "group_label": "Slip-plane"
       },
       {
@@ -1869,7 +1872,7 @@
         "label": "MIPS",
         "group": "rotational",
         "hint": "MIPS variant: MIPS",
-        "count": 301,
+        "count": 303,
         "group_label": "Slip-plane"
       },
       {
@@ -1909,7 +1912,7 @@
         "label": "None",
         "group": "none",
         "hint": "No detected protection technology",
-        "count": 280,
+        "count": 276,
         "group_label": "None"
       }
     ],
@@ -43056,7 +43059,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T09:57:58.311285+00:00"
+          "fetched_at": "2026-11-30T14:49:55.958561+00:00"
         },
         "at": {
           "price": null,
@@ -43117,7 +43120,7 @@
         "sample_prices": [
           152.3
         ],
-        "fetched_at": "2026-11-30T09:57:58.311285+00:00",
+        "fetched_at": "2026-11-30T14:49:55.958561+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 166.87,
@@ -45355,12 +45358,12 @@
         "url": "https://www.helmet.beam.vt.edu/bicycle-helmet-ratings.html"
       },
       "protection": {
-        "has_mips": false,
-        "mips_variant": null,
-        "mips_label": null,
-        "rotational_tech": null,
-        "rotational_label": null,
-        "source": null
+        "has_mips": true,
+        "mips_variant": "spherical",
+        "mips_label": "MIPS Spherical",
+        "rotational_tech": "mips",
+        "rotational_label": "MIPS Spherical",
+        "source": "text"
       },
       "protection_tech": "mips_spherical",
       "protection_group": "spherical",
@@ -47880,26 +47883,14 @@
         "de": {
           "price": 128.44,
           "currency": "EUR",
-          "rating": 4.1,
+          "rating": null,
           "review_count": null,
-          "url": "https://www.amazon.de/dp/B08YD2SNWL",
-          "source": "amazon_de",
-          "sources": [
-            {
-              "source": "amazon_de",
-              "title": "Troy Lee Designs Fahrradhelm A1 Mips Classic, Navy - Blau, S, 190",
-              "price": 128.44,
-              "currency": "EUR",
-              "url": "https://www.amazon.de/dp/B08YD2SNWL",
-              "rating": 4.1,
-              "review_count": null,
-              "available": true,
-              "match_score": 1.0
-            }
-          ],
+          "url": null,
+          "source": "",
+          "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T09:59:44.609363+00:00"
+          "fetched_at": "2026-11-30T14:50:16.779960+00:00"
         },
         "at": {
           "price": null,
@@ -47920,7 +47911,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T09:59:44.609363+00:00"
+          "fetched_at": "2026-11-30T14:50:16.779960+00:00"
         }
       },
       "manufacturer": {
@@ -47950,32 +47941,18 @@
         "amount": 128.44,
         "currency": "EUR",
         "usd_equiv": 140.73,
-        "sources": [
-          "amazon_de"
-        ],
-        "source_details": [
-          {
-            "source": "amazon_de",
-            "title": "Troy Lee Designs Fahrradhelm A1 Mips Classic, Navy - Blau, S, 190",
-            "price": 128.44,
-            "currency": "EUR",
-            "url": "https://www.amazon.de/dp/B08YD2SNWL",
-            "rating": 4.1,
-            "review_count": null,
-            "available": true,
-            "match_score": 1.0
-          }
-        ],
+        "sources": [],
+        "source_details": [],
         "price_window": "30d_latest",
         "price_sample_days": 1,
         "sample_prices": [
           128.44
         ],
-        "fetched_at": "2026-11-30T09:59:44.609363+00:00",
+        "fetched_at": "2026-11-30T14:50:16.779960+00:00",
         "better_than_test": false
       },
       "price_comparison_usd": 140.73,
-      "price_comparison_label": "128.44 EUR (30d latest; amazon_de)"
+      "price_comparison_label": "128.44 EUR (30d latest; )"
     },
     {
       "id": "poc-tectal-race-spin",
@@ -48985,7 +48962,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:00:09.376514+00:00"
+          "fetched_at": "2026-11-30T14:50:22.709993+00:00"
         }
       },
       "manufacturer": {
@@ -49022,7 +48999,7 @@
         "sample_prices": [
           222.0
         ],
-        "fetched_at": "2026-11-30T10:00:09.376514+00:00",
+        "fetched_at": "2026-11-30T14:50:22.709993+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 265.64,
@@ -60735,7 +60712,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:04:48.945113+00:00"
+          "fetched_at": "2026-11-30T14:51:18.978142+00:00"
         },
         "at": {
           "price": 151.99,
@@ -60747,7 +60724,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:04:48.945113+00:00"
+          "fetched_at": "2026-11-30T14:51:18.978142+00:00"
         },
         "ch": {
           "price": null,
@@ -60793,7 +60770,7 @@
         "sample_prices": [
           147.23
         ],
-        "fetched_at": "2026-11-30T10:04:48.945113+00:00",
+        "fetched_at": "2026-11-30T14:51:18.978142+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 161.32,
@@ -61014,7 +60991,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:04:54.485304+00:00"
+          "fetched_at": "2026-11-30T14:51:24.569581+00:00"
         },
         "at": {
           "price": null,
@@ -61069,7 +61046,7 @@
         "sample_prices": [
           139.71
         ],
-        "fetched_at": "2026-11-30T10:04:54.485304+00:00",
+        "fetched_at": "2026-11-30T14:51:24.569581+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 153.08,
@@ -67519,7 +67496,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:07:16.916384+00:00"
+          "fetched_at": "2026-11-30T14:51:37.044301+00:00"
         },
         "at": {
           "price": null,
@@ -67574,7 +67551,7 @@
         "sample_prices": [
           177.02
         ],
-        "fetched_at": "2026-11-30T10:07:16.916384+00:00",
+        "fetched_at": "2026-11-30T14:51:37.044301+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 193.96,
@@ -73106,7 +73083,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:09:13.028791+00:00"
+          "fetched_at": "2026-11-30T14:52:12.559090+00:00"
         },
         "at": {
           "price": null,
@@ -73161,7 +73138,7 @@
         "sample_prices": [
           74.0
         ],
-        "fetched_at": "2026-11-30T10:09:13.028791+00:00",
+        "fetched_at": "2026-11-30T14:52:12.559090+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 81.08,
@@ -79736,7 +79713,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:11:48.285475+00:00"
+          "fetched_at": "2026-11-30T14:52:58.340676+00:00"
         },
         "at": {
           "price": null,
@@ -79791,7 +79768,7 @@
         "sample_prices": [
           177.02
         ],
-        "fetched_at": "2026-11-30T10:11:48.285475+00:00",
+        "fetched_at": "2026-11-30T14:52:58.340676+00:00",
         "better_than_test": false
       },
       "price_comparison_usd": 193.96,
@@ -80389,20 +80366,18 @@
       "value_ratio": 0.002551,
       "image_url": "https://www.helmet.beam.vt.edu/images/bicycle/bontrager-solstice.jpg",
       "features": {
-        "mips_standard": true,
+        "mips_standard": false,
         "mips_spherical": false,
         "wavecel": false,
         "spin": false,
         "sweet_2vi": false,
         "koroyd": false,
-        "rotational_protection": true,
+        "rotational_protection": false,
         "nta8776": false,
         "asia_fit": false,
         "round_fit": false
       },
-      "feature_labels": [
-        "MIPS"
-      ],
+      "feature_labels": [],
       "eu_brand": true,
       "eu_version": true,
       "european_market": true,
@@ -80486,8 +80461,8 @@
         "rotational_label": null,
         "source": null
       },
-      "protection_tech": "mips_standard",
-      "protection_group": "rotational",
+      "protection_tech": "none",
+      "protection_group": "none",
       "current_price": {
         "amount": 34.99,
         "currency": "EUR",
@@ -82232,7 +82207,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:12:38.659147+00:00"
+          "fetched_at": "2026-11-30T14:53:10.379542+00:00"
         },
         "at": {
           "price": null,
@@ -82287,7 +82262,7 @@
         "sample_prices": [
           126.87
         ],
-        "fetched_at": "2026-11-30T10:12:38.659147+00:00",
+        "fetched_at": "2026-11-30T14:53:10.379542+00:00",
         "better_than_test": true
       },
       "price_comparison_usd": 139.01,
@@ -86457,7 +86432,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:13:43.640846+00:00"
+          "fetched_at": "2026-11-30T14:53:34.079892+00:00"
         },
         "at": {
           "price": 27.99,
@@ -86469,7 +86444,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:13:43.640846+00:00"
+          "fetched_at": "2026-11-30T14:53:34.079892+00:00"
         },
         "ch": {
           "price": null,
@@ -105164,7 +105139,7 @@
           "sources": [],
           "price_window": "30d_latest",
           "price_sample_days": 1,
-          "fetched_at": "2026-11-30T10:19:01.438392+00:00"
+          "fetched_at": "2026-11-30T14:54:17.522681+00:00"
         },
         "at": {
           "price": null,

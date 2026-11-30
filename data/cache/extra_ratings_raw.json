@@ -1,10 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T09:01:51.981419+00:00",
+    "generated_at": "2026-11-30T14:45:34.968148+00:00",
     "sources": {
       "certimoov": {
         "fetched": 228,
-        "matched": 43
+        "matched": 35,
+        "error": "ReadTimeout: The read operation timed out",
+        "stale": true,
+        "stale_since": "2026-11-30T09:01:51.981419+00:00"
       },
       "folksam": {
         "fetched": 20,

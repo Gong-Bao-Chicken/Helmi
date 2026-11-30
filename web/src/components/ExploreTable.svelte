@@ -80,7 +80,7 @@
 <section class="mt-6" aria-labelledby="explore-title">
   <div class="flex flex-wrap items-end justify-between gap-3">
     <div>
-      <h1 id="explore-title" class="text-2xl font-semibold tracking-tight">All helmets</h1>
+      <h1 id="explore-title" class="text-3xl font-semibold">All helmets</h1>
       <p class="mt-1 text-sm text-ink-2">{rows.length} of {dataset.helmets.length} helmets. Click a row for full lab results and prices.</p>
     </div>
     <div class="flex flex-wrap gap-2">

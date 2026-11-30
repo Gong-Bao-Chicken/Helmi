@@ -133,7 +133,7 @@
       <HelmetImage {helmet} class="size-32 shrink-0" />
       <div class="min-w-0">
         <p class="text-sm text-ink-3">{helmet.brand}</p>
-        <h2 id="drawer-title" class="text-2xl leading-tight font-semibold tracking-tight">{helmet.model}</h2>
+        <h2 id="drawer-title" class="text-2xl leading-tight font-semibold">{helmet.model}</h2>
         {#if ranked?.picks.length}
           <div class="mt-2 flex flex-wrap gap-1">
             {#each ranked.picks as kind (kind)}

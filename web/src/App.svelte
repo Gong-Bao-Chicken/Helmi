@@ -48,12 +48,12 @@
       </div>
     {:else if !dataset || !result}
       <!-- Same shape as the first screen, so nothing jumps when the data arrives. -->
-      <div class="mx-auto max-w-4xl animate-pulse pt-14 sm:pt-20" aria-busy="true">
+      <div class="mx-auto max-w-5xl animate-pulse pt-10 sm:pt-16" aria-busy="true">
         <span class="sr-only" aria-live="polite">Loading helmets…</span>
-        <div class="mx-auto h-10 max-w-xl rounded-xl bg-surface-2"></div>
-        <div class="mx-auto mt-4 h-5 max-w-lg rounded-lg bg-surface-2"></div>
-        <div class="mt-12 grid grid-cols-2 gap-3 md:grid-cols-3">
-          {#each Array(9) as _, i (i)}<div class="h-24 rounded-2xl bg-surface-2"></div>{/each}
+        <div class="h-14 max-w-md rounded-xl bg-surface-2 sm:h-24 sm:max-w-2xl"></div>
+        <div class="mt-5 h-12 max-w-xl rounded-lg bg-surface-2"></div>
+        <div class="mt-16 border-b border-line-strong sm:mt-24">
+          {#each Array(9) as _, i (i)}<div class="h-24 border-t border-line-strong"></div>{/each}
         </div>
       </div>
     {:else if app.view === "about"}

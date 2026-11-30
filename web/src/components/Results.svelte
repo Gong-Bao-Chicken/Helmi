@@ -25,7 +25,7 @@
 <section aria-labelledby="results-title" class="min-w-0">
   <div class="flex flex-wrap items-end justify-between gap-3">
     <div>
-      <h1 id="results-title" class="text-2xl font-semibold tracking-tight">
+      <h1 id="results-title" class="text-3xl font-semibold">
         {#if result.ranked.length}
           {result.ranked.length} {result.ranked.length === 1 ? "helmet fits" : "helmets fit"}
         {:else}

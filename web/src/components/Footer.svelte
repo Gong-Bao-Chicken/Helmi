@@ -8,7 +8,7 @@
 </script>
 
 <footer class="mx-auto mt-16 max-w-[96rem] border-t border-line px-4 py-6 text-xs text-ink-3 sm:px-6">
-  <p class="font-medium text-ink-2">Independent · no affiliate links · no ads · no tracking</p>
+  <p class="font-medium text-ink-2">Independent: no affiliate links, no ads, no tracking.</p>
   <p class="mt-1 flex flex-wrap gap-x-4 gap-y-1">
     {#if dataset}<span>Data from {relativeDate(dataset.meta.generated_at)}, updated weekly</span>{/if}
     <button class="underline hover:text-ink" onclick={() => (app.view = "about")}>How it works</button>

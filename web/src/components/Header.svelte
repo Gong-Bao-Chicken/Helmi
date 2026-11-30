@@ -63,7 +63,7 @@
             <span class="size-3 rounded-full ring-1 ring-black/10" style="background: {hex}"></span>
           {/each}
         </summary>
-        <div class="card absolute right-0 z-40 mt-2 max-h-[75vh] w-[min(34rem,calc(100vw-2rem))] overflow-y-auto p-2">
+        <div class="card float absolute right-0 z-40 mt-2 max-h-[75vh] w-[min(34rem,calc(100vw-2rem))] overflow-y-auto p-2">
           <p class="label px-2 pt-1 pb-2">Colorway</p>
           <div class="grid gap-0.5 sm:grid-cols-2">
           {#each COLORWAYS as c (c.key)}
@@ -123,7 +123,7 @@
         <path d="M4 20a12 12 0 0 1 24 0v2H4z" fill="var(--accent)" />
         <path d="M8 22h20l-2 4H8z" fill="var(--accent)" opacity=".55" />
       </svg>
-      <span class="font-semibold tracking-tight">Helmi</span>
+      <span class="display text-2xl">Helmi</span>
     </button>
 
     <nav class="hidden gap-1 rounded-xl bg-surface-2 p-1 text-sm sm:flex" aria-label="Views">
@@ -154,7 +154,7 @@
           ><path d="M4 6h16M4 12h16M4 18h16" /></svg
         >
       </summary>
-      <div class="card absolute right-0 z-40 mt-2 flex w-[calc(100vw-2rem)] max-w-sm flex-col gap-3 p-3">
+      <div class="card float absolute right-0 z-40 mt-2 flex w-[calc(100vw-2rem)] max-w-sm flex-col gap-3 p-3">
         {#if dataset}<p class="text-xs text-ink-3">Data from {relativeDate(dataset.meta.generated_at)}</p>{/if}
         <div class="flex flex-wrap items-center gap-3">{@render controls("market-mobile")}</div>
       </div>

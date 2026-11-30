@@ -146,7 +146,7 @@
 
 <section class="mx-auto mt-6 max-w-6xl space-y-10" aria-labelledby="charts-title">
   <div>
-    <h1 id="charts-title" class="text-2xl font-semibold tracking-tight">Charts</h1>
+    <h1 id="charts-title" class="text-3xl font-semibold">Charts</h1>
     <p class="mt-1 max-w-3xl text-sm text-ink-2">
       Everything the data can tell you about helmets. These charts look at the whole catalogue, not your shortlist. Hover a dot to see the
       helmet (it lights up in every chart), click it for full details.
@@ -170,7 +170,7 @@
 
   <!-- PRICE & VALUE -->
   <div class="space-y-6">
-    <h2 class="text-xl font-semibold tracking-tight">Price and value</h2>
+    <h2 class="text-2xl font-semibold">Price and value</h2>
     <figure class="card p-5">
       <h3 class="mb-1 text-lg font-semibold">Does paying more buy more safety?</h3>
       <p class="mb-4 text-sm text-ink-2">
@@ -247,7 +247,7 @@
 
   <!-- WHAT MAKES A HELMET SAFE -->
   <div class="space-y-6">
-    <h2 class="text-xl font-semibold tracking-tight">What makes a helmet safe?</h2>
+    <h2 class="text-2xl font-semibold">What makes a helmet safe?</h2>
     <div class="grid gap-6 lg:grid-cols-2">
       <figure class="card p-5">
         <h3 class="mb-1 text-lg font-semibold">Which riding style is safest?</h3>
@@ -314,7 +314,7 @@
 
   <!-- LABS -->
   <div class="space-y-6">
-    <h2 class="text-xl font-semibold tracking-tight">Inside the lab tests</h2>
+    <h2 class="text-2xl font-semibold">Inside the lab tests</h2>
 
     <figure class="card p-5">
       <h3 class="mb-1 text-lg font-semibold">Do the labs agree?</h3>
@@ -408,7 +408,7 @@
 
   <!-- AERO -->
   <div class="space-y-6">
-    <h2 class="text-xl font-semibold tracking-tight">Aero</h2>
+    <h2 class="text-2xl font-semibold">Aero</h2>
     <figure class="card p-5">
       <h3 class="mb-1 text-lg font-semibold">Do you have to choose between fast and safe?</h3>
       <p class="mb-4 text-sm text-ink-2">

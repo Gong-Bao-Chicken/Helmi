@@ -21,7 +21,7 @@
 </script>
 
 <article class="prose-helmi mx-auto max-w-3xl py-10">
-  <h1 class="text-3xl font-semibold tracking-tight">How Helmi works</h1>
+  <h1 class="text-3xl font-semibold">How Helmi works</h1>
   <p class="mt-3 text-lg text-ink-2">
     Helmi ranks bicycle helmets by independent crash tests, not by marketing, stickers or reviews. It is a non-commercial project: no ads,
     no affiliate links, no tracking, and no manufacturer or shop has any say in the results.

@@ -58,7 +58,7 @@
     <span class="sr-only">How this score is calculated</span>
   </button>
   {#if open}
-    <div {id} class="card absolute top-full z-30 {align === 'start' ? 'left-0' : 'right-0'} mt-1 w-72 p-3 text-left text-xs shadow-card">
+    <div {id} class="card absolute top-full z-30 {align === 'start' ? 'left-0' : 'right-0'} mt-1 float w-72 p-3 text-left text-xs">
       <p class="font-medium text-ink">Safer than {Math.round(safety * 100)}% of lab-tested helmets</p>
       {#if source === "fused" && evidence.labs.length}
         <p class="mt-1 text-ink-3">Each lab's result becomes a percentile among the helmets that lab tested. Labs are weighted by how rigorous their test is:</p>
@@ -82,7 +82,7 @@
         <p class="mt-1 text-ink-3">Ranked by {labLabel(source)} only, among the helmets that lab tested.</p>
       {/if}
       <button class="mt-2 text-accent hover:underline" onclick={() => ((app.view = "about"), (app.selected = null), (open = false))}>
-        How the score works →
+        How the score works
       </button>
     </div>
   {/if}

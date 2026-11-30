@@ -1,7 +1,7 @@
 """Price step: shop failures degrade gracefully, implausible offers are dropped."""
 
 from helmet_data import pipeline
-from helmet_data.crawlers import price_sources
+from helmet_data.crawlers import price_sources, stealth_fetch
 from helmet_data.crawlers.price_sources import PriceOffer, build_search_context, score_offer
 from helmet_data.steps import prices
 
@@ -417,3 +417,17 @@ def test_one_wrong_cheap_match_does_not_hide_two_shops_that_agree():
     kept, _, dropped = prices.drop_price_outliers(offers, [], test_usd=95.0, rates=RATES)
     assert {o.source for o in kept} == {"idealo", "geizhals", "toppreise"}
     assert [d["source"] for d in dropped] == ["idealo_at"]
+
+
+def test_idealo_late_2026_layout_is_read_by_test_id():
+    # Idealo dropped its sr-* class names in November 2026; items are now marked by data-testid.
+    item = (
+        '<div class="-mr-px border" data-testid="result-item"><div data-testid="item-tile">'
+        '<a data-testid="resultItemLink" href="https://www.idealo.de/preisvergleich/OffersOfProduct/1_-cytal.html">'
+        '<div data-testid="product-summary-title">POC Cytal Helm</div></a>'
+        '<div data-testid="detailed-price-info-price">ab 139,99 €</div></div></div>'
+    )
+    html = "<html><body>" + item + "<!--" + "x" * 20000 + "--></body></html>"
+    assert stealth_fetch.is_idealo_html(html)
+    found = price_sources.search_idealo_html(html, build_search_context("POC", "Cytal"))
+    assert [(o.source, o.price) for o in found] == [("idealo", 139.99)]

@@ -118,7 +118,8 @@ def is_idealo_html(html: str) -> bool:
         return False
     if "sec-if-cpt-container" in html or "akamai" in html.lower():
         return False
-    return any(marker in html for marker in ("product-list-entry", "productList-item", "sr-resultList__item"))
+    markers = ('data-testid="result-item"', "product-list-entry", "productList-item", "sr-resultList__item")
+    return any(marker in html for marker in markers)
 
 
 def mark_geizhals_rate_limited() -> None:
@@ -227,6 +228,11 @@ def _stealth_get_locked(
                     retry_after = int(response.headers.get("Retry-After", 5))
                     time.sleep(min(retry_after, MAX_429_WAIT_S))
                     break
+
+                if response.status_code == 404:
+                    # The site's own answer (Idealo: no results), not a bot block: another
+                    # browser fingerprint would get the same page.
+                    return last_status, last_text
 
                 if response.status_code != 200:
                     continue

@@ -554,14 +554,19 @@ def search_idealo_html(
         return []
     source = "idealo_at" if domain.endswith(".at") else "idealo"
     base_url = f"https://{domain}"
-    # 2026 layout: CSS-module classes with hashed suffixes (sr-resultList__item_m, …).
+    # Late-2026 layout: utility classes only, so items are found by data-testid. Before that:
+    # CSS-module classes with hashed suffixes (sr-resultList__item_m, …).
     soup = BeautifulSoup(html, "html.parser")
-    items = soup.select('[class*="sr-resultList__item"]')
+    items = soup.select('[data-testid="result-item"], [class*="sr-resultList__item"]')
     if items:
         offers: list[PriceOffer] = []
         for item in items:
-            title_el = item.select_one('[class*="sr-productSummary__title"]')
-            price_el = item.select_one('[class*="sr-detailedPriceInfo__price"]')
+            title_el = item.select_one(
+                '[data-testid="product-summary-title"], [class*="sr-productSummary__title"]'
+            )
+            price_el = item.select_one(
+                '[data-testid="detailed-price-info-price"], [class*="sr-detailedPriceInfo__price"]'
+            )
             link_el = item.select_one("a[href]")
             if not title_el or not price_el:
                 continue

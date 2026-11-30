@@ -230,10 +230,17 @@
     "error": null
   },
   "scott-split-mips": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.amazon.de/dp/B0G38FLT6W",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "mips_standard",
+    "snippet": "Scott Split MIPS Triathlon Zeitfahrhelm weiß 2027: Größe: M/L (57-62 cm) : A",
+    "source": "retailer_amazon_de",
+    "sources_tried": [
+      "amazon_de"
+    ],
+    "error": null
   },
   "fox-racing-dropframe-pro-2020-version": {
     "fetched": true,
@@ -2684,10 +2691,17 @@
     "error": null
   },
   "bell-division": {
-    "fetched": false,
+    "fetched": true,
+    "product_url": "https://www.amazon.de/dp/B077Z7WTWN",
     "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "mips_label": null,
+    "protection_tech": "none",
+    "snippet": null,
+    "source": "retailer_amazon_de",
+    "sources_tried": [
+      "amazon_de"
+    ],
+    "error": null
   },
   "100-percent-altis": {
     "fetched": true,
@@ -3000,10 +3014,17 @@
     "error": null
   },
   "extra-abus-montrailer-quin-mtb-velvet": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://geizhals.de/abus-montrailer-quin-helm-velvet-black-87310-87311-a2261030.html",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "sweet_2vi",
+    "snippet": "ab € 25,99 55 Angebote UVEX Surge Aero MIPS Helm black matt (S41009801) ab € 135,99 39 Angebote ABUS Ga",
+    "source": "retailer_geizhals",
+    "sources_tried": [
+      "geizhals"
+    ],
+    "error": null
   },
   "extra-nutcase-little-nutty": {
     "fetched": true,
@@ -3675,10 +3696,17 @@
     "error": null
   },
   "extra-aero-giant-rivet": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/210673988_-rivet-mips-zeitfahrhelmet-white-giant.html",
+    "mips_variant": "air_node",
+    "mips_label": "MIPS Air Node",
+    "protection_tech": "sweet_2vi",
+    "snippet": "Giant Rivet Mips ZeitfahrHelmet White ab 290,39 € | Vergleiche Black Friday",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
+    ],
+    "error": null
   },
   "extra-aero-giro-aerohead": {
     "fetched": true,
@@ -4160,10 +4188,17 @@
     "error": null
   },
   "extra-aero-rudy-project-nytron-pro": {
-    "fetched": false,
+    "fetched": true,
+    "product_url": "https://www.amazon.de/dp/B0CHYY27X1",
     "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "mips_label": null,
+    "protection_tech": "none",
+    "snippet": null,
+    "source": "retailer_amazon_de",
+    "sources_tried": [
+      "amazon_de"
+    ],
+    "error": null
   },
   "extra-poc-ventral-air-mips": {
     "fetched": true,
@@ -4309,10 +4344,17 @@
     "error": null
   },
   "extra-trek-tyro": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/208468084_-tyro-trek.html",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "mips_standard",
+    "snippet": "oun-I 2.0 ab&nbsp;36,60 € 4 uvex i-vo 2 MIPS Helmet 2026 ab&nbsp;82,95 € 5 uvex Urban Planet LED ab&nbsp",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
+    ],
+    "error": null
   },
   "extra-aero-van-rysel-fcr": {
     "fetched": false,
@@ -4364,6 +4406,53 @@
     "sources_tried": [
       "idealo",
       "amazon_de"
+    ],
+    "error": null
+  },
+  "extra-kali-central": {
+    "fetched": false,
+    "mips_variant": null,
+    "protection_tech": null,
+    "error": "no_product_urls"
+  },
+  "met-parachute-mcr-2": {
+    "fetched": true,
+    "product_url": "https://www.amazon.de/dp/B0F9WT433G",
+    "mips_variant": "integra",
+    "mips_label": "MIPS Integra",
+    "protection_tech": "mips_integra",
+    "snippet": "MET Parachute MCR MIPS Integralhelm für Fahrräder, Pistazien-Mattgrün, Größe 52-56",
+    "source": "retailer_amazon_de",
+    "sources_tried": [
+      "idealo",
+      "amazon_de"
+    ],
+    "error": null
+  },
+  "met-manta": {
+    "fetched": true,
+    "product_url": "https://www.amazon.de/dp/B0FQ39LJ67",
+    "mips_variant": "air_node",
+    "mips_label": "MIPS Air Node",
+    "protection_tech": "mips_air_node",
+    "snippet": "Road Helmet MET Manta MIPS - S / 52-56cm - Hyper Teal MY26 : Amazon.de: Sport &amp; Fr",
+    "source": "retailer_amazon_de",
+    "sources_tried": [
+      "idealo",
+      "amazon_de"
+    ],
+    "error": null
+  },
+  "specialized-evade-3": {
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202579405_-sw-evade-3-specialized.html",
+    "mips_variant": "air_node",
+    "mips_label": "MIPS Air Node",
+    "protection_tech": "sweet_2vi",
+    "snippet": "rlauf Preiswecker Produktübersicht: mit MIPS (Kopfschutz System) mit Belüftungssystem Produktdetails Ähn",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
     ],
     "error": null
   }

@@ -4455,5 +4455,11 @@
       "idealo"
     ],
     "error": null
+  },
+  "kask-protone-icon": {
+    "fetched": false,
+    "mips_variant": null,
+    "protection_tech": null,
+    "error": "no_product_urls"
   }
 }

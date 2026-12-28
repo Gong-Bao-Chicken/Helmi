@@ -3229,10 +3229,17 @@
     "error": null
   },
   "extra-endura-fs260-pro-mips-helmet-ii": {
-    "fetched": false,
-    "mips_variant": null,
-    "protection_tech": null,
-    "error": "no_product_urls"
+    "fetched": true,
+    "product_url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202130650_-fs260-pro-ii-endura.html",
+    "mips_variant": "standard",
+    "mips_label": "MIPS",
+    "protection_tech": "mips_standard",
+    "snippet": "kte Rennradhelme 1 Specialized Align II MIPS ab&nbsp;39,90 € 2 ABUS GameChanger 2.0 ab&nbsp;168,90 € 3 u",
+    "source": "retailer_idealo",
+    "sources_tried": [
+      "idealo"
+    ],
+    "error": null
   },
   "extra-abus-moventor-20": {
     "fetched": true,
